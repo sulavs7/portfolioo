@@ -1,0 +1,180 @@
+.section { background: var(--bg2); }
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 64px;
+  align-items: start;
+  margin-top: 52px;
+}
+
+/* ── Info ─────────────────────────────────────────────── */
+.infoTitle {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.35rem; font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.infoPara {
+  font-size: 0.9rem;
+  color: var(--text2);
+  line-height: 1.78;
+  margin-bottom: 28px;
+}
+
+.socials {
+  display: flex; flex-direction: column; gap: 10px;
+  margin-bottom: 30px;
+}
+
+.social {
+  display: flex; align-items: center; gap: 12px;
+  padding: 11px 18px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border2);
+  font-size: 0.86rem; font-weight: 500;
+  transition: all var(--transition);
+}
+
+.social:hover {
+  transform: translateX(5px);
+  border-color: var(--hover-color, var(--accent));
+  color: var(--hover-color, var(--accent));
+  background: var(--hover-bg, rgba(var(--accent-rgb),0.08));
+  box-shadow: 0 6px 20px rgba(0,0,0,0.14);
+}
+
+.socialIcon {
+  width: 18px; height: 18px;
+  flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+}
+
+.socialIcon svg { width: 18px; height: 18px; }
+
+.directLabel {
+  display: block;
+  font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--text3);
+  margin-bottom: 6px;
+}
+
+.email {
+  font-size: 0.95rem; font-weight: 500;
+  color: var(--accent);
+  transition: color var(--transition);
+}
+
+.email:hover { color: var(--accent2); }
+
+/* ── Form ─────────────────────────────────────────────── */
+.formWrap {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  backdrop-filter: blur(12px);
+}
+
+.formTitle {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.15rem; font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.formSub {
+  font-size: 0.8rem; color: var(--text3);
+  margin-bottom: 26px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.group { margin-bottom: 18px; }
+
+.label {
+  display: block;
+  font-size: 0.75rem; font-weight: 700;
+  letter-spacing: 0.07em; text-transform: uppercase;
+  color: var(--text2);
+  margin-bottom: 7px;
+}
+
+.control {
+  width: 100%;
+  padding: 11px 15px;
+  background: var(--surface);
+  border: 1px solid var(--border2);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.9rem;
+  transition: border-color var(--transition), box-shadow var(--transition);
+  outline: none;
+}
+
+.control::placeholder { color: var(--text3); }
+
+.control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(var(--accent-rgb), 0.18);
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.submit {
+  width: 100%;
+  padding: 13px;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: #fff;
+  font-weight: 700; font-size: 0.95rem;
+  box-shadow: 0 8px 28px var(--glow);
+  transition: all var(--transition);
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+}
+
+.submit:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 36px var(--glow);
+}
+
+.submit:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.msg {
+  margin-top: 14px;
+  padding: 11px 15px;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem; font-weight: 500;
+  text-align: center;
+}
+
+.success {
+  background: rgba(var(--accent3-rgb), 0.1);
+  color: var(--accent3);
+  border: 1px solid rgba(var(--accent3-rgb), 0.2);
+}
+
+.error {
+  background: rgba(var(--accent2-rgb), 0.1);
+  color: var(--accent2);
+  border: 1px solid rgba(var(--accent2-rgb), 0.2);
+}
+
+/* ── Responsive ───────────────────────────────────────── */
+@media (max-width: 860px) {
+  .grid { grid-template-columns: 1fr; gap: 40px; }
+}
+
+@media (max-width: 520px) {
+  .row { grid-template-columns: 1fr; }
+  .formWrap { padding: 24px 20px; }
+}

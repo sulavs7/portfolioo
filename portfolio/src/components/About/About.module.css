@@ -1,0 +1,74 @@
+.section { background: var(--bg2); }
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+/* ── Text ─────────────────────────────────────────────── */
+.para {
+  color: var(--text2);
+  line-height: 1.82;
+  margin-bottom: 14px;
+  font-size: 0.96rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 26px;
+}
+
+/* ── Cards ────────────────────────────────────────────── */
+.cards { display: flex; flex-direction: column; gap: 14px; }
+
+.card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  backdrop-filter: blur(10px);
+  transition: all var(--transition);
+}
+
+.card:hover {
+  border-color: rgba(var(--accent-rgb), 0.4);
+  transform: translateX(6px);
+  box-shadow: -4px 0 0 var(--accent), 0 12px 36px rgba(0,0,0,0.18);
+}
+
+.cardIcon {
+  width: 44px; height: 44px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.2rem;
+}
+
+.cardTitle {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.cardBody {
+  font-size: 0.82rem;
+  color: var(--text2);
+  line-height: 1.55;
+}
+
+/* ── Responsive ───────────────────────────────────────── */
+@media (max-width: 860px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+}

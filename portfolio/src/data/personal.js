@@ -21,7 +21,7 @@ export const personal = {
     { num: '2', label: 'Research Areas' },
   ],
   cvFile: '/cv.pdf',   // ← place your CV as /public/cv.pdf
-  email: 'you@example.com',
+  email: 'sulavspkt7@gmail.com',
 }
 
 export const socials = [

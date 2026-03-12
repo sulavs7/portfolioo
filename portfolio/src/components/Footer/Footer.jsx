@@ -1,14 +1,13 @@
-import { socials, personal } from '../../data/personal'
-import styles from './Footer.module.css'
+import { socials, personal } from "../../data/personal";
+import styles from "./Footer.module.css";
 
 export default function Footer() {
-  const year = new Date().getFullYear()
+  const year = new Date().getFullYear();
 
   return (
     <footer className={styles.footer}>
       <div className={`container ${styles.inner}`}>
-
-        <div className={styles.logo}>&lt;YourName /&gt;</div>
+        <div className={styles.logo}>&lt;SS /&gt;</div>
 
         <p className={styles.role}>
           {personal.role} · Computer Vision · Deep Learning
@@ -33,8 +32,7 @@ export default function Footer() {
         <p className={styles.copy}>
           © {year} {personal.name}. Built with ❤️ &amp; a lot of ☕
         </p>
-
       </div>
     </footer>
-  )
+  );
 }
